@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Grade Calculator</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <p class="eyebrow">Student Grading System</p>
+    <h1>Know where you <em>stand.</em></h1>
+    <p class="subtitle">Add your courses and watch your average update live.</p>
+  </header>
+
+  <div class="layout">
+  <form id="form" novalidate>
+    <section class="card">
+    <h2>Student details</h2>
+    <div class="info">
+      <label>Student name <input id="name" autocomplete="name"></label>
+      <label>Student ID <input id="studentId"></label>
+      <label class="wide">Department <input id="department"></label>
+    </div>
+
+    </section>
+
+    <section class="card">
+    <div class="section-head">
+      <h2>Courses</h2>
+      <span>Scores from 0–100</span>
+    </div>
+    <div id="courses"></div>
+
+    <button type="button" id="add">+ Add course</button>
+    </section>
+
+    <button type="submit" class="primary">Calculate grade</button>
+  </form>
+
+    <aside>
+      <div id="ring">
+        <div><strong id="liveAverage">0</strong><span>average</span></div>
+      </div>
+      <p id="liveGrade">Enter a score to begin</p>
+      <div id="result" aria-live="polite" hidden></div>
+    </aside>
+  </div>
+</main>
+
+<script src="js/script.js"></script>
+</body>
+</html>
